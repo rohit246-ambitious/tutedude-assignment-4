@@ -1,0 +1,2 @@
+Hello, python!
+Lerning file handling in python
